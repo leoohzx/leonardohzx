@@ -1,0 +1,26 @@
+Body {
+    color: rgb(255, 255, 255);
+    background: rgb(61, 14, 14);
+    margin: 15px
+
+    }
+
+    header {
+        border-bottom: solid 2px rgb(168, 197, 235)
+        margin: 26px;
+        padding: 15px;
+        font-size: 30px;
+        color: rgb (168, 197, 235)
+        }
+
+
+section {
+            background: rgb (#bb6767)
+            padding: 25px;
+            display: flex;
+            }
+
+            div {
+                margin-right: 20px;
+
+                }
